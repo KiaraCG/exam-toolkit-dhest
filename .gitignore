@@ -13,3 +13,10 @@ __pycache__/
 !/examples/minimal_exam/RawExams/
 !/examples/minimal_exam/RawExams/Exam001.pdf
 !/examples/minimal_exam/RawExams/Exam002.pdf
+llm_output/
+grades/
+logs/
+**/evals*/
+**/old_fullrubric/
+**/debug_last_response.txt
+results_tables*.html
