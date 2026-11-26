@@ -20,3 +20,4 @@ logs/
 **/old_fullrubric/
 **/debug_last_response.txt
 results_tables*.html
+meta_runs/
