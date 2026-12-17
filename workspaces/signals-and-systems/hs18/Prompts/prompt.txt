@@ -97,7 +97,7 @@ EXAM-SPECIFIC MANIFEST AND POLICIES
   "expected_item_count": 14,
   "expected_total_max_points": 55,
   "rubric_sha256": "81b5ac0266b1437e49c34043d9795f1417a435f4265343849d8db7d37d4c6187",
-  "exam_notes": "Benchmark setting: each submission contains the answers of an AI model, not a student, typed and labelled by question part (e.g. 'Question 3.1'; Question 7 may appear as 7a = a_1 and 7b = b_0). The rubric is a compact text version of the official corrected solution, with reference answers and the official point allocations; follow them for partial credit. Answers must be justified except where stated. No negative marking. No final grade conversion.",
+  "exam_notes": "Benchmark setting: each submission contains the answers of an AI model, not a student, typed and labelled by question part (e.g. 'Question 3.1'; Question 7 may appear as 7a = a_1 and 7b = b_0). The rubric is a compact text version of the official corrected solution, with reference answers and the official point allocations; follow them for partial credit. Answers must be justified except where stated. No negative marking. No final grade conversion. The submission is a table whose answers are labelled with ids q1, q2, ...; map them to the rubric part labels as follows: q1=1.1, q2=1.2, q3=2, q4=3.1, q5=3.2, q6=4, q7=5.1, q8=5.2, q9=6, q10=7 (a_1), q11=7 (b_0), q12=8.1, q13=8.2, q14=8.3, q15=8.4.",
   "items": [
     {
       "rubric_item": "1.1.a",
@@ -209,7 +209,7 @@ EXAM-SPECIFIC MANIFEST AND POLICIES
       "part_id": "7",
       "problem_id": "7",
       "score_mode": "step",
-      "notes": "Award partial credit according to the official point allocation in the rubric.",
+      "notes": "ONE criterion covering both a_1 and b_0 (submission ids q10 and q11). Return exactly one grade with rubric_item '7.a' (never '7.b'). Award partial credit according to the official point allocation.",
       "dependencies": [],
       "score_step": 0.5
     },

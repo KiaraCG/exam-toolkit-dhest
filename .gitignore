@@ -21,3 +21,5 @@ logs/
 **/debug_last_response.txt
 results_tables*.html
 meta_runs/
+demo_workspace/
+workspaces/

@@ -113,7 +113,7 @@
       "problem_id": "7",
       "score_mode": "step",
       "score_step": 0.5,
-      "notes": "Award partial credit according to the official point allocation in the rubric.",
+      "notes": "ONE criterion covering both a_1 and b_0 (submission ids q10 and q11). Return exactly one grade with rubric_item '7.a' (never '7.b'). Award partial credit according to the official point allocation.",
       "dependencies": []
     },
     {
